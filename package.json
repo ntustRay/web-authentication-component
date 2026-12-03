@@ -1,6 +1,6 @@
 {
   "name": "@ntustray/web-authentication-component",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Configurable authentication flows, multilingual React components and identity provider adapters.",
   "type": "module",
   "license": "MIT",
