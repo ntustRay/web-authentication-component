@@ -1435,50 +1435,50 @@
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthButton:17",
+      "id": "src/react/primitives.tsx#AuthButton:22",
       "name": "AuthButton",
       "file": "src/react/primitives.tsx",
-      "line": 17,
+      "line": 22,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthFeedback:153",
+      "id": "src/react/primitives.tsx#AuthFeedback:164",
       "name": "AuthFeedback",
       "file": "src/react/primitives.tsx",
-      "line": 153,
+      "line": 164,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthField:43",
+      "id": "src/react/primitives.tsx#AuthField:49",
       "name": "AuthField",
       "file": "src/react/primitives.tsx",
-      "line": 43,
+      "line": 49,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthFieldProps:38",
+      "id": "src/react/primitives.tsx#AuthFieldProps:44",
       "name": "AuthFieldProps",
       "file": "src/react/primitives.tsx",
-      "line": 38,
+      "line": 44,
       "kind": "interface",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthGate:265",
+      "id": "src/react/primitives.tsx#AuthGate:276",
       "name": "AuthGate",
       "file": "src/react/primitives.tsx",
-      "line": 265,
+      "line": 276,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthStatus:203",
+      "id": "src/react/primitives.tsx#AuthStatus:214",
       "name": "AuthStatus",
       "file": "src/react/primitives.tsx",
-      "line": 203,
+      "line": 214,
       "kind": "function",
       "exported": true
     },
@@ -1491,18 +1491,18 @@
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#PasswordField:75",
+      "id": "src/react/primitives.tsx#PasswordField:82",
       "name": "PasswordField",
       "file": "src/react/primitives.tsx",
-      "line": 75,
+      "line": 82,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#SignOutButton:180",
+      "id": "src/react/primitives.tsx#SignOutButton:191",
       "name": "SignOutButton",
       "file": "src/react/primitives.tsx",
-      "line": 180,
+      "line": 191,
       "kind": "function",
       "exported": true
     },
@@ -4431,32 +4431,32 @@
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthButton:17",
+      "to": "src/react/primitives.tsx#AuthButton:22",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthFeedback:153",
+      "to": "src/react/primitives.tsx#AuthFeedback:164",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthField:43",
+      "to": "src/react/primitives.tsx#AuthField:49",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthFieldProps:38",
+      "to": "src/react/primitives.tsx#AuthFieldProps:44",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthGate:265",
+      "to": "src/react/primitives.tsx#AuthGate:276",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthStatus:203",
+      "to": "src/react/primitives.tsx#AuthStatus:214",
       "kind": "declares"
     },
     {
@@ -4466,41 +4466,41 @@
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#PasswordField:75",
+      "to": "src/react/primitives.tsx#PasswordField:82",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#SignOutButton:180",
+      "to": "src/react/primitives.tsx#SignOutButton:191",
       "kind": "declares"
     },
     {
-      "from": "src/react/primitives.tsx#AuthGate:265",
+      "from": "src/react/primitives.tsx#AuthGate:276",
       "to": "src/react/context.tsx#useAuth:49",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#AuthStatus:203",
+      "from": "src/react/primitives.tsx#AuthStatus:214",
       "to": "src/react/context.tsx#useAuth:49",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#AuthStatus:203",
+      "from": "src/react/primitives.tsx#AuthStatus:214",
       "to": "src/react/locale.tsx#useAuthLocale:48",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#PasswordField:75",
+      "from": "src/react/primitives.tsx#PasswordField:82",
       "to": "src/react/locale.tsx#useAuthLocale:48",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#SignOutButton:180",
+      "from": "src/react/primitives.tsx#SignOutButton:191",
       "to": "src/react/context.tsx#useAuth:49",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#SignOutButton:180",
+      "from": "src/react/primitives.tsx#SignOutButton:191",
       "to": "src/react/locale.tsx#useAuthLocale:48",
       "kind": "calls"
     },

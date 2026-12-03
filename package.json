@@ -108,6 +108,7 @@
     "@types/react-dom": "19.3.0",
     "better-auth": "1.7.18",
     "jsdom": "27.4.0",
+    "micro-cues": "https://codeload.github.com/ntustRay/micro-cues/tar.gz/6d575eb84a3906937a28043d9d2769fafa519b00",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "typescript": "5.9.3",

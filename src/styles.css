@@ -1,3 +1,5 @@
+@import "micro-cues/ui.css";
+
 @layer mr-auth {
   .mra-root {
     --auth-bg: #ffffff;
@@ -67,7 +69,6 @@
     animation: mra-enter var(--auth-duration) ease-out;
   }
   .mra-field {
-    display: grid;
     gap: 7px;
   }
   .mra-field label {
@@ -127,9 +128,6 @@
     stroke-linejoin: round;
   }
   .mra-button {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
     gap: 10px;
     min-height: 46px;
     padding: 11px 16px;
@@ -249,19 +247,7 @@
     overflow-wrap: anywhere;
   }
   .mra-spinner {
-    width: 1em;
-    height: 1em;
-    display: inline-block;
     flex-shrink: 0;
-    border: 2px solid currentColor;
-    border-inline-end-color: transparent;
-    border-radius: 50%;
-    animation: mra-spin 0.7s linear infinite;
-  }
-  @keyframes mra-spin {
-    to {
-      transform: rotate(360deg);
-    }
   }
   @keyframes mra-enter {
     from {
