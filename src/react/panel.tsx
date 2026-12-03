@@ -288,7 +288,7 @@ function LocalizedPanel({
               <AuthFeedback tone="info">{messages.unavailable}</AuthFeedback>
               <button
                 type="button"
-                className="mra-link"
+                className="mc-button mra-link"
                 onClick={() => {
                   void auth.refresh();
                 }}
@@ -380,7 +380,7 @@ function LocalizedPanel({
               <p className="mra-hint">{messages.redirectHelp}</p>
               <button
                 type="button"
-                className="mra-link"
+                className="mc-button mra-link"
                 onClick={() => {
                   void auth.cancelRedirect();
                 }}
@@ -394,7 +394,7 @@ function LocalizedPanel({
               <p className="mra-hint">{messages.settling}</p>
               <button
                 type="button"
-                className="mra-link"
+                className="mc-button mra-link"
                 disabled={auth.state.operation.action === "sign-out"}
                 onClick={() => {
                   void perform(() => auth.signOut(), null);
@@ -410,7 +410,7 @@ function LocalizedPanel({
                 {auth.methods.registration && (
                   <button
                     type="button"
-                    className="mra-link"
+                    className="mc-button mra-link"
                     disabled={disabled || busy}
                     onClick={() => change("sign-up")}
                   >
@@ -420,7 +420,7 @@ function LocalizedPanel({
                 {auth.methods.recovery && (
                   <button
                     type="button"
-                    className="mra-link"
+                    className="mc-button mra-link"
                     disabled={disabled || busy}
                     onClick={() => change("forgot-password")}
                   >
@@ -430,7 +430,7 @@ function LocalizedPanel({
                 {auth.methods.verification && (
                   <button
                     type="button"
-                    className="mra-link"
+                    className="mc-button mra-link"
                     disabled={disabled || busy}
                     onClick={() => change("resend-verification")}
                   >
@@ -441,7 +441,7 @@ function LocalizedPanel({
             ) : (
               <button
                 type="button"
-                className="mra-link"
+                className="mc-button mra-link"
                 disabled={disabled || busy}
                 onClick={() => change("sign-in")}
               >

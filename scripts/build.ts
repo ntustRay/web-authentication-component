@@ -1,4 +1,4 @@
-import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import ts from "typescript";
 
@@ -25,7 +25,15 @@ if (diagnostics.length > 0) {
   process.exit(1);
 }
 await mkdir(resolve(base, "dist"), { recursive: true });
-await cp(resolve(base, "src/styles.css"), resolve(base, "dist/styles.css"));
+const styles = await readFile(resolve(base, "src/styles.css"), "utf8");
+const sharedStyles = await readFile(
+  new URL(import.meta.resolve("micro-cues/ui.css")),
+  "utf8",
+);
+await writeFile(
+  resolve(base, "dist/styles.css"),
+  styles.replace('@import "micro-cues/ui.css";', () => sharedStyles),
+);
 // tsc preserves the use-client boundary and module structure; no bundler erases it.
 for (const name of ["index", "context", "panel", "primitives"]) {
   const target = resolve(base, `dist/react/${name}.js`);

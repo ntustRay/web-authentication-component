@@ -12,7 +12,12 @@ import { useAuth } from "./context.js";
 import { useAuthLocale } from "./locale.js";
 import { type AuthMessages } from "./messages.js";
 export function LoadingIcon({ className = "" }: { className?: string }) {
-  return <span className={`mra-spinner ${className}`} aria-hidden="true" />;
+  return (
+    <span
+      className={`mc-spinner mra-spinner ${className}`}
+      aria-hidden="true"
+    />
+  );
 }
 export function AuthButton({
   pending = false,
@@ -27,6 +32,7 @@ export function AuthButton({
     <button
       type="button"
       {...props}
+      className={`mc-button ${props.className ?? ""}`.trim()}
       disabled={props.disabled || pending}
       aria-busy={pending || undefined}
     >
@@ -51,10 +57,11 @@ export function AuthField({ label, error, hint, ...input }: AuthFieldProps) {
     .filter(Boolean)
     .join(" ");
   return (
-    <div className="mra-field">
+    <div className="mc-field-group mra-field">
       <label htmlFor={id}>{label}</label>
       <input
         {...input}
+        className={`mc-field ${input.className ?? ""}`.trim()}
         id={id}
         aria-invalid={!!error}
         aria-describedby={description || undefined}
@@ -94,11 +101,15 @@ export function PasswordField({
     .filter(Boolean)
     .join(" ");
   return (
-    <div className="mra-field" lang={input.lang ?? localization.locale}>
+    <div
+      className="mc-field-group mra-field"
+      lang={input.lang ?? localization.locale}
+    >
       <label htmlFor={id}>{label}</label>
       <div className="mra-password">
         <input
           {...input}
+          className={`mc-field ${input.className ?? ""}`.trim()}
           id={id}
           type={visible ? "text" : "password"}
           aria-invalid={!!error}
@@ -114,7 +125,7 @@ export function PasswordField({
         />
         <button
           type="button"
-          className="mra-reveal"
+          className="mc-button mra-reveal"
           onClick={() => setVisible(!visible)}
           aria-label={visible ? messages.hidePassword : messages.showPassword}
           aria-pressed={visible}
@@ -226,7 +237,7 @@ export function AuthStatus({
         <AuthFeedback tone="error">{messages.unavailable}</AuthFeedback>
         <button
           type="button"
-          className="mra-button"
+          className="mc-button mra-button"
           onClick={() => {
             void auth.refresh();
           }}
