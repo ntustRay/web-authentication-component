@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — 2026-12-03
+
+- Apply shared control styles to the React authentication panel and bundle the styles in the published CSS.
+
 ## 0.3.0
 
 - New passwords default to 8–128 Unicode code points. Applications can set a higher minimum on the client and identity server.
