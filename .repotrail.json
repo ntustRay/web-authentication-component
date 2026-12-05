@@ -1,0 +1,15 @@
+{
+  "publishWorkflow": true,
+  "annotations": [
+    {
+      "from": "src/react",
+      "to": "src",
+      "kind": "lifecycle",
+      "label": "React provider 啟動共用 controller",
+      "evidence": {
+        "path": "src/react/context.tsx",
+        "fragment": "const stop = controller.start();"
+      }
+    }
+  ]
+}

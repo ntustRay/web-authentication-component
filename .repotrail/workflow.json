@@ -1,0 +1,304 @@
+{
+  "schema": "repotrail/workflow-v1",
+  "snapshotId": "0b4dc64edd9f08b03add2cd00117dbd81e2cf73b56310e8f3d6980c5af7a1ff7",
+  "partial": false,
+  "totals": {
+    "modules": 9,
+    "connections": 24,
+    "annotations": 1
+  },
+  "modules": [
+    {
+      "id": ".",
+      "label": "根目錄"
+    },
+    {
+      "id": ".github",
+      "label": ".github"
+    },
+    {
+      "id": "examples",
+      "label": "examples"
+    },
+    {
+      "id": "scripts",
+      "label": "scripts"
+    },
+    {
+      "id": "src",
+      "label": "src"
+    },
+    {
+      "id": "src/adapters",
+      "label": "src/adapters"
+    },
+    {
+      "id": "src/react",
+      "label": "src/react"
+    },
+    {
+      "id": "src/server",
+      "label": "src/server"
+    },
+    {
+      "id": "tests",
+      "label": "tests"
+    }
+  ],
+  "connections": [
+    {
+      "from": "tests",
+      "to": "src",
+      "kind": "calls",
+      "count": 247,
+      "evidence": {
+        "path": "tests/adapters.test.ts",
+        "line": 81
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src",
+      "kind": "imports",
+      "count": 76,
+      "evidence": {
+        "path": "tests/adapters.test.ts",
+        "line": 12
+      }
+    },
+    {
+      "from": "src/adapters",
+      "to": "src",
+      "kind": "calls",
+      "count": 66,
+      "evidence": {
+        "path": "src/adapters/better-auth.ts",
+        "line": 116
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src/adapters",
+      "kind": "calls",
+      "count": 63,
+      "evidence": {
+        "path": "tests/adapters.test.ts",
+        "line": 80
+      }
+    },
+    {
+      "from": "src/adapters",
+      "to": "src",
+      "kind": "imports",
+      "count": 36,
+      "evidence": {
+        "path": "src/adapters/better-auth.ts",
+        "line": 1
+      }
+    },
+    {
+      "from": "examples",
+      "to": "src",
+      "kind": "imports",
+      "count": 32,
+      "evidence": {
+        "path": "examples/playground/demo-adapter.ts",
+        "line": 1
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src/adapters",
+      "kind": "imports",
+      "count": 26,
+      "evidence": {
+        "path": "tests/adapters.test.ts",
+        "line": 2
+      }
+    },
+    {
+      "from": "examples",
+      "to": "src",
+      "kind": "calls",
+      "count": 20,
+      "evidence": {
+        "path": "examples/playground/demo-adapter.ts",
+        "line": 17
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src/server",
+      "kind": "calls",
+      "count": 20,
+      "evidence": {
+        "path": "tests/server.test.ts",
+        "line": 37
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src/react",
+      "kind": "calls",
+      "count": 19,
+      "evidence": {
+        "path": "tests/locale.test.tsx",
+        "line": 68
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src/react",
+      "kind": "imports",
+      "count": 19,
+      "evidence": {
+        "path": "tests/locale.test.tsx",
+        "line": 5
+      }
+    },
+    {
+      "from": "examples",
+      "to": "src/adapters",
+      "kind": "imports",
+      "count": 18,
+      "evidence": {
+        "path": "examples/projects/dev-map-lab.ts",
+        "line": 1
+      }
+    },
+    {
+      "from": "tests",
+      "to": "src/server",
+      "kind": "imports",
+      "count": 14,
+      "evidence": {
+        "path": "tests/server.test.ts",
+        "line": 5
+      }
+    },
+    {
+      "from": "src/server",
+      "to": "src",
+      "kind": "imports",
+      "count": 13,
+      "evidence": {
+        "path": "src/server/guards.ts",
+        "line": 1
+      }
+    },
+    {
+      "from": "src/react",
+      "to": "src",
+      "kind": "imports",
+      "count": 12,
+      "evidence": {
+        "path": "src/react/context.tsx",
+        "line": 9
+      }
+    },
+    {
+      "from": "src/react",
+      "to": "src",
+      "kind": "calls",
+      "count": 7,
+      "evidence": {
+        "path": "src/react/panel.tsx",
+        "line": 364
+      }
+    },
+    {
+      "from": "examples",
+      "to": "src/adapters",
+      "kind": "calls",
+      "count": 5,
+      "evidence": {
+        "path": "examples/projects/dev-map-lab.ts",
+        "line": 25
+      }
+    },
+    {
+      "from": "examples",
+      "to": "src/react",
+      "kind": "imports",
+      "count": 5,
+      "evidence": {
+        "path": "examples/playground/main.tsx",
+        "line": 5
+      }
+    },
+    {
+      "from": "examples",
+      "to": "src/react",
+      "kind": "calls",
+      "count": 4,
+      "evidence": {
+        "path": "examples/playground/main.tsx",
+        "line": 24
+      }
+    },
+    {
+      "from": "scripts",
+      "to": "src",
+      "kind": "calls",
+      "count": 4,
+      "evidence": {
+        "path": "scripts/verify-dist.mjs",
+        "line": 28
+      }
+    },
+    {
+      "from": "scripts",
+      "to": "src",
+      "kind": "imports",
+      "count": 3,
+      "evidence": {
+        "path": "scripts/verify-dist.mjs",
+        "line": 7
+      }
+    },
+    {
+      "from": "scripts",
+      "to": "src/react",
+      "kind": "imports",
+      "count": 2,
+      "evidence": {
+        "path": "scripts/verify-dist.mjs",
+        "line": 8
+      }
+    },
+    {
+      "from": "src/server",
+      "to": "src",
+      "kind": "calls",
+      "count": 2,
+      "evidence": {
+        "path": "src/server/password.ts",
+        "line": 24
+      }
+    },
+    {
+      "from": "src",
+      "to": "src/server",
+      "kind": "calls",
+      "count": 1,
+      "evidence": {
+        "path": "src/errors.ts",
+        "line": 12
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "from": "src/react",
+      "to": "src",
+      "label": "React provider 啟動共用 controller",
+      "kind": "lifecycle",
+      "state": "current",
+      "reason": "verified",
+      "evidence": {
+        "path": "src/react/context.tsx",
+        "line": 22
+      }
+    }
+  ]
+}

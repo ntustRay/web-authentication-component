@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "kind": "library",
+  "entrypoints": [
+    {
+      "path": "src/controller.ts",
+      "purpose": "建立共用的登入狀態與非同步操作佇列"
+    },
+    {
+      "path": "src/react/context.tsx",
+      "purpose": "React 訂閱與 controller 生命週期"
+    },
+    {
+      "path": "src/adapters/better-auth.ts",
+      "purpose": "轉接 Better Auth 回傳的身份資料"
+    },
+    {
+      "path": "src/server/index.ts",
+      "purpose": "後端驗證、密碼與 recovery 工具入口"
+    },
+    {
+      "path": "agents/architecture/README.md",
+      "purpose": "專案架構、主要流程與修改入口"
+    }
+  ],
+  "commands": {
+    "verify": "bun run verify",
+    "test": "bun run test",
+    "audit": "bun audit"
+  }
+}
