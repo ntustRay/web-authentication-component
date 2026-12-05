@@ -3,6 +3,7 @@
   "files": {
     "includes": [
       "**",
+      "!.codegraph",
       "!dist",
       "!demo-dist",
       "!docs/code-graph.json",

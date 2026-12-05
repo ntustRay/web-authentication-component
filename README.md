@@ -140,3 +140,7 @@ From a repository checkout, run `bun install --frozen-lockfile` and `bun run dev
 After changing source files, run `bun run format`, `bun run graph`, then `bun run verify`. Verification covers TypeScript, behavior tests, SDK interfaces, entry-point imports and the production playground build. Live OAuth, email delivery and app-specific authorization require testing against the host service.
 
 [Public API](https://github.com/ntustRay/web-authentication-component/blob/main/docs/API.md) · [Architecture](https://github.com/ntustRay/web-authentication-component/blob/main/docs/ARCHITECTURE.md) · [Code graph](https://github.com/ntustRay/web-authentication-component/blob/main/docs/CODE_GRAPH.md) · [Machine-readable graph](https://github.com/ntustRay/web-authentication-component/blob/main/docs/code-graph.json) · [Agent editing guide](https://github.com/ntustRay/web-authentication-component/blob/main/AGENTS.md) · [Project migration notes](https://github.com/ntustRay/web-authentication-component/blob/main/docs/MIGRATION.md)
+
+## 開發導覽
+
+[專案架構與程式流程](agents/architecture/README.md) · [Agent 開發規則](AGENTS.md) · [專案待辦](TODO.md)

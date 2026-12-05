@@ -48,3 +48,9 @@ This repository is a reusable npm library. Read README.md, docs/API.md and docs/
 ## Delivery
 
 Keep docs/code-graph.json and docs/CODE_GRAPH.md generated from source. Do not hand-edit them. Do not commit dist/node_modules/secrets. npm publish requires a valid publishing identity and the documented initial setup. Report package delivery, live app migration and npm publication separately.
+
+## 專案架構
+
+[專案架構與程式流程](agents/architecture/README.md) · [看板入口與驗證指令](project.json) · [待辦](TODO.md)
+
+修改跨模組流程後，使用已啟用 RepoTrail 的 CodeGraph 執行 `codegraph sync`，核對來源位置及 `.repotrail/workflow.json`。首次索引使用 `codegraph init --yes --local-only`。
