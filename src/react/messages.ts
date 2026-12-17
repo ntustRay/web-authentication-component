@@ -191,7 +191,7 @@ export function formatMessage(
   values: Record<string, string | number>,
 ): string {
   return template.replace(/\{(\w+)\}/g, (match, key: string) =>
-    String(values[key] ?? match),
+    Object.hasOwn(values, key) ? String(values[key] ?? match) : match,
   );
 }
 
@@ -276,4 +276,77 @@ export type AuthMessageOverrides = Partial<
 > & {
   errors?: Partial<AuthMessages["errors"]>;
   issues?: Partial<AuthMessages["issues"]>;
+};
+
+export const ko: AuthMessages = {
+  signIn: "로그인",
+  signUp: "계정 만들기",
+  signOut: "로그아웃",
+  forgot: "비밀번호를 잊으셨나요?",
+  reset: "새 비밀번호 설정",
+  verify: "이메일 인증",
+  resend: "인증 메일 다시 보내기",
+  email: "이메일",
+  password: "비밀번호",
+  confirmation: "비밀번호 확인",
+  name: "표시 이름(선택)",
+  code: "인증 코드",
+  showPassword: "비밀번호 표시",
+  hidePassword: "비밀번호 숨기기",
+  capsLock: "Caps Lock이 켜져 있습니다.",
+  waiting: "처리 중…",
+  settling: "이전 요청이 끝날 때까지 기다려 주세요.",
+  checking: "로그인 상태 확인 중…",
+  signedIn: "로그인됨",
+  signedOut: "로그아웃됨",
+  sent: "등록된 이메일 주소인 경우 비밀번호 재설정 링크 또는 코드가 전송됩니다. 받은편지함과 스팸함을 확인해 주세요.",
+  verificationSent:
+    "이메일 인증이 필요한 경우 인증 메일이 전송됩니다. 가장 최근 메일의 링크 또는 코드를 사용해 주세요.",
+  passwordUpdated: "비밀번호가 변경되었습니다. 다시 로그인해 주세요.",
+  verified: "이메일 인증이 완료되었습니다. 로그인해 주세요.",
+  redirected: "로그인 페이지를 여는 중…",
+  redirectHelp:
+    "로그인 페이지가 열리지 않거나 닫힌 경우 로그인 상태를 다시 확인해 주세요.",
+  cancelRedirect: "로그인 상태 다시 확인",
+  back: "로그인으로 돌아가기",
+  other: "다른 로그인 방법",
+  unavailable: "로그인 상태를 확인할 수 없습니다. 다시 시도해 주세요.",
+  retry: "다시 확인",
+  mismatch: "비밀번호가 일치하지 않습니다.",
+  invalidEmail: "올바른 이메일 주소를 입력해 주세요.",
+  policyTitle: "새 비밀번호 조건",
+  passwordLength: "최소 {min}자",
+  passwordMax: "최대 {max}자",
+  byteLimit: "UTF-8 기준 최대 {bytes}바이트",
+  cooldown: "{seconds}초 후 다시 보낼 수 있습니다",
+  provider: "{provider} 계정으로 로그인",
+  separator: "또는 이메일로 로그인",
+  notice: "안내",
+  success: "완료",
+  error: "처리하지 못했습니다",
+  errors: {
+    "invalid-input": "입력한 내용을 확인해 주세요.",
+    "invalid-credentials": "이메일 또는 비밀번호가 올바르지 않습니다.",
+    "verification-required": "로그인하기 전에 이메일을 인증해 주세요.",
+    "rate-limited": "시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주세요.",
+    unavailable:
+      "로그인 서비스를 이용할 수 없습니다. 잠시 후 다시 시도해 주세요.",
+    unsupported: "이 로그인 방법을 사용할 수 없습니다.",
+    expired: "코드 또는 링크가 만료되었습니다. 새로 요청해 주세요.",
+    "weak-password": "아래 비밀번호 조건을 확인해 주세요.",
+    cancelled: "취소되었습니다. 다시 시도할 수 있습니다.",
+    timeout:
+      "로그인 요청 시간이 초과되었습니다. 다시 시도하기 전에 로그인 상태를 확인해 주세요.",
+    unknown: "처리하지 못했습니다. 잠시 후 다시 시도해 주세요.",
+  },
+  issues: {
+    "too-short": "비밀번호가 너무 짧습니다",
+    "too-long": "비밀번호가 너무 깁니다",
+    "too-many-bytes": "UTF-8 바이트 제한을 초과했습니다",
+    uppercase: "영문 대문자 포함",
+    lowercase: "영문 소문자 포함",
+    number: "숫자 포함",
+    symbol: "특수문자 포함",
+    blocked: "흔하거나 금지된 비밀번호는 사용할 수 없습니다",
+  },
 };

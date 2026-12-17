@@ -169,7 +169,7 @@ Adapter 必須處理真實協定，不可只回傳成功。透過 `success(value
 | ------------------------ | --------------------------------------------------------------------- |
 | `initialView`            | `sign-in`；uncontrolled 起始頁                                        |
 | `view` / `onViewChange`  | controlled view；可接 router                                          |
-| `locale`                 | `zh-TW`；另有 `en`、`ja`                                              |
+| `locale`                 | `zh-TW`；另有 `en`、`ja`、`ko`                                        |
 | `messages`               | 部分覆寫；errors／issues 會逐項合併                                   |
 | `theme`                  | `auto`、`light`、`dark`                                               |
 | `className` / `unstyled` | 自訂 root／停用預設 root class                                        |

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+- Add Korean (`ko`, `ko-KR`) across the React UI, including password policy, verification, recovery and accessible controls.
+- Conceal revealed passwords on Escape, focus exit, window blur, visibility change and disabled or read-only transitions. Disable spelling and correction while revealed.
+- Improve narrow layouts and the password toggle touch target. Keep unknown interpolation keys literal.
+
 ## 0.3.1 — 2026-12-03
 
 - Apply shared control styles to the React authentication panel and bundle the styles in the published CSS.
