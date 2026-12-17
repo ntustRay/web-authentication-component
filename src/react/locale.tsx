@@ -5,6 +5,7 @@ import {
   type AuthMessages,
   en,
   ja,
+  ko,
   zhTW,
 } from "./messages.js";
 
@@ -37,6 +38,8 @@ function selectCatalog(canonical: string, custom: boolean): AuthLocale {
       return { locale: custom ? canonical : "zh-TW", messages: zhTW };
     case "ja":
       return { locale: canonical, messages: ja };
+    case "ko":
+      return { locale: canonical, messages: ko };
     case "en":
       return { locale: canonical, messages: en };
     default:

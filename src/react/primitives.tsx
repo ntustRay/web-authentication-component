@@ -90,7 +90,25 @@ export function PasswordField({
   const messages = supplied ?? localization.messages;
   const generated = useId();
   const id = input.id ?? generated;
-  const [visible, setVisible] = useState(false);
+  const [revealed, setVisible] = useState(false);
+  const locked = !!(input.disabled || input.readOnly);
+  const visible = revealed && !locked;
+  useEffect(() => {
+    if (!revealed) return;
+    if (locked) {
+      setVisible(false);
+      return;
+    }
+    function conceal() {
+      setVisible(false);
+    }
+    window.addEventListener("blur", conceal);
+    document.addEventListener("visibilitychange", conceal);
+    return () => {
+      window.removeEventListener("blur", conceal);
+      document.removeEventListener("visibilitychange", conceal);
+    };
+  }, [revealed, locked]);
   const [caps, setCaps] = useState(false);
   const described = [
     input["aria-describedby"],
@@ -106,12 +124,24 @@ export function PasswordField({
       lang={input.lang ?? localization.locale}
     >
       <label htmlFor={id}>{label}</label>
-      <div className="mra-password">
+      <div
+        className="mra-password"
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget))
+            setVisible(false);
+        }}
+        onKeyDown={(event) => {
+          if (event.key === "Escape") setVisible(false);
+        }}
+      >
         <input
           {...input}
           className={`mc-field ${input.className ?? ""}`.trim()}
           id={id}
           type={visible ? "text" : "password"}
+          spellCheck={false}
+          autoCorrect="off"
+          autoCapitalize="none"
           aria-invalid={!!error}
           aria-describedby={described || undefined}
           onKeyUp={(event) => {
@@ -128,8 +158,9 @@ export function PasswordField({
           className="mc-button mra-reveal"
           onClick={() => setVisible(!visible)}
           aria-label={visible ? messages.hidePassword : messages.showPassword}
+          aria-controls={id}
           aria-pressed={visible}
-          disabled={input.disabled || input.readOnly}
+          disabled={locked}
         >
           {visible ? (
             <svg viewBox="0 0 24 24" aria-hidden="true">

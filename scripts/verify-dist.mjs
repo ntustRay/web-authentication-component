@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { createElement } from "react";
 import { renderToString } from "react-dom/server";
 import { createAuthController, githubOnly, success } from "../dist/index.js";
-import { AuthPanel, AuthProvider } from "../dist/react/index.js";
+import { AuthPanel, AuthProvider, ko } from "../dist/react/index.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const pkg = JSON.parse(await readFile(resolve(root, "package.json"), "utf8"));
@@ -34,6 +34,14 @@ const html = renderToString(
   createElement(AuthProvider, { controller }, createElement(AuthPanel)),
 );
 assert.match(html, /GitHub/);
+const korean = renderToString(
+  createElement(
+    AuthProvider,
+    { controller, locale: "ko-KR" },
+    createElement(AuthPanel),
+  ),
+);
+assert.ok(korean.includes(ko.provider.replace("{provider}", "GitHub")));
 assert.doesNotMatch(html, /type="password"/);
 for (const name of ["supabase", "better-auth", "neon", "hosted"])
   await import(new URL(`../dist/adapters/${name}.js`, import.meta.url));

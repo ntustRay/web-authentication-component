@@ -100,7 +100,7 @@ Keep your PKCE callback and server session checks. Open `<AuthPanel initialView=
 
 ## Languages
 
-Set `locale` on `AuthProvider` to translate the whole sign-in flow, including status text, field validation, pending states and accessibility labels. The built-in catalogs are English (`en`), Traditional Chinese (`zh-TW`) and Japanese (`ja`). Omitting the locale preserves the Traditional Chinese default. Set it from your app's current language to switch at runtime.
+Set `locale` on `AuthProvider` to translate the whole sign-in flow, including status text, field validation, pending states and accessibility labels. The built-in catalogs are English (`en`), Traditional Chinese (`zh-TW`), Japanese (`ja`) and Korean (`ko`). Omitting the locale preserves the Traditional Chinese default. Set it from your app's current language to switch at runtime.
 
 ```tsx
 <AuthProvider

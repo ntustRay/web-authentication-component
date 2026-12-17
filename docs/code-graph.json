@@ -1171,50 +1171,50 @@
       "exported": true
     },
     {
-      "id": "src/react/locale.tsx#AuthLocale:16",
+      "id": "src/react/locale.tsx#AuthLocale:17",
       "name": "AuthLocale",
       "file": "src/react/locale.tsx",
-      "line": 16,
+      "line": 17,
       "kind": "interface",
       "exported": true
     },
     {
-      "id": "src/react/locale.tsx#AuthLocaleOptions:11",
+      "id": "src/react/locale.tsx#AuthLocaleOptions:12",
       "name": "AuthLocaleOptions",
       "file": "src/react/locale.tsx",
-      "line": 11,
+      "line": 12,
       "kind": "interface",
       "exported": true
     },
     {
-      "id": "src/react/locale.tsx#AuthLocaleProvider:52",
+      "id": "src/react/locale.tsx#AuthLocaleProvider:55",
       "name": "AuthLocaleProvider",
       "file": "src/react/locale.tsx",
-      "line": 52,
+      "line": 55,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/locale.tsx#canonicalize:26",
+      "id": "src/react/locale.tsx#canonicalize:27",
       "name": "canonicalize",
       "file": "src/react/locale.tsx",
-      "line": 26,
+      "line": 27,
       "kind": "function",
       "exported": false
     },
     {
-      "id": "src/react/locale.tsx#selectCatalog:34",
+      "id": "src/react/locale.tsx#selectCatalog:35",
       "name": "selectCatalog",
       "file": "src/react/locale.tsx",
-      "line": 34,
+      "line": 35,
       "kind": "function",
       "exported": false
     },
     {
-      "id": "src/react/locale.tsx#useAuthLocale:48",
+      "id": "src/react/locale.tsx#useAuthLocale:51",
       "name": "useAuthLocale",
       "file": "src/react/locale.tsx",
-      "line": 48,
+      "line": 51,
       "kind": "function",
       "exported": true
     },
@@ -1263,6 +1263,14 @@
       "name": "ja",
       "file": "src/react/messages.ts",
       "line": 198,
+      "kind": "constant",
+      "exported": true
+    },
+    {
+      "id": "src/react/messages.ts#ko:281",
+      "name": "ko",
+      "file": "src/react/messages.ts",
+      "line": 281,
       "kind": "constant",
       "exported": true
     },
@@ -1443,10 +1451,10 @@
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthFeedback:164",
+      "id": "src/react/primitives.tsx#AuthFeedback:195",
       "name": "AuthFeedback",
       "file": "src/react/primitives.tsx",
-      "line": 164,
+      "line": 195,
       "kind": "function",
       "exported": true
     },
@@ -1467,20 +1475,28 @@
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthGate:276",
+      "id": "src/react/primitives.tsx#AuthGate:307",
       "name": "AuthGate",
       "file": "src/react/primitives.tsx",
-      "line": 276,
+      "line": 307,
       "kind": "function",
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#AuthStatus:214",
+      "id": "src/react/primitives.tsx#AuthStatus:245",
       "name": "AuthStatus",
       "file": "src/react/primitives.tsx",
-      "line": 214,
+      "line": 245,
       "kind": "function",
       "exported": true
+    },
+    {
+      "id": "src/react/primitives.tsx#conceal:102",
+      "name": "conceal",
+      "file": "src/react/primitives.tsx",
+      "line": 102,
+      "kind": "function",
+      "exported": false
     },
     {
       "id": "src/react/primitives.tsx#LoadingIcon:14",
@@ -1499,10 +1515,10 @@
       "exported": true
     },
     {
-      "id": "src/react/primitives.tsx#SignOutButton:191",
+      "id": "src/react/primitives.tsx#SignOutButton:222",
       "name": "SignOutButton",
       "file": "src/react/primitives.tsx",
-      "line": 191,
+      "line": 222,
       "kind": "function",
       "exported": true
     },
@@ -4051,32 +4067,32 @@
     },
     {
       "from": "src/react/locale.tsx",
-      "to": "src/react/locale.tsx#AuthLocale:16",
+      "to": "src/react/locale.tsx#AuthLocale:17",
       "kind": "declares"
     },
     {
       "from": "src/react/locale.tsx",
-      "to": "src/react/locale.tsx#AuthLocaleOptions:11",
+      "to": "src/react/locale.tsx#AuthLocaleOptions:12",
       "kind": "declares"
     },
     {
       "from": "src/react/locale.tsx",
-      "to": "src/react/locale.tsx#AuthLocaleProvider:52",
+      "to": "src/react/locale.tsx#AuthLocaleProvider:55",
       "kind": "declares"
     },
     {
       "from": "src/react/locale.tsx",
-      "to": "src/react/locale.tsx#canonicalize:26",
+      "to": "src/react/locale.tsx#canonicalize:27",
       "kind": "declares"
     },
     {
       "from": "src/react/locale.tsx",
-      "to": "src/react/locale.tsx#selectCatalog:34",
+      "to": "src/react/locale.tsx#selectCatalog:35",
       "kind": "declares"
     },
     {
       "from": "src/react/locale.tsx",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "declares"
     },
     {
@@ -4085,18 +4101,18 @@
       "kind": "imports"
     },
     {
-      "from": "src/react/locale.tsx#AuthLocaleProvider:52",
-      "to": "src/react/locale.tsx#canonicalize:26",
+      "from": "src/react/locale.tsx#AuthLocaleProvider:55",
+      "to": "src/react/locale.tsx#canonicalize:27",
       "kind": "calls"
     },
     {
-      "from": "src/react/locale.tsx#AuthLocaleProvider:52",
-      "to": "src/react/locale.tsx#selectCatalog:34",
+      "from": "src/react/locale.tsx#AuthLocaleProvider:55",
+      "to": "src/react/locale.tsx#selectCatalog:35",
       "kind": "calls"
     },
     {
-      "from": "src/react/locale.tsx#AuthLocaleProvider:52",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "from": "src/react/locale.tsx#AuthLocaleProvider:55",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "calls"
     },
     {
@@ -4122,6 +4138,11 @@
     {
       "from": "src/react/messages.ts",
       "to": "src/react/messages.ts#ja:198",
+      "kind": "declares"
+    },
+    {
+      "from": "src/react/messages.ts",
+      "to": "src/react/messages.ts#ko:281",
       "kind": "declares"
     },
     {
@@ -4306,7 +4327,7 @@
     },
     {
       "from": "src/react/panel.tsx#LocalizedPanel:86",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "calls"
     },
     {
@@ -4351,7 +4372,7 @@
     },
     {
       "from": "src/react/panel.tsx#PanelForm:458",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "calls"
     },
     {
@@ -4436,7 +4457,7 @@
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthFeedback:164",
+      "to": "src/react/primitives.tsx#AuthFeedback:195",
       "kind": "declares"
     },
     {
@@ -4451,12 +4472,17 @@
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthGate:276",
+      "to": "src/react/primitives.tsx#AuthGate:307",
       "kind": "declares"
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#AuthStatus:214",
+      "to": "src/react/primitives.tsx#AuthStatus:245",
+      "kind": "declares"
+    },
+    {
+      "from": "src/react/primitives.tsx",
+      "to": "src/react/primitives.tsx#conceal:102",
       "kind": "declares"
     },
     {
@@ -4471,37 +4497,37 @@
     },
     {
       "from": "src/react/primitives.tsx",
-      "to": "src/react/primitives.tsx#SignOutButton:191",
+      "to": "src/react/primitives.tsx#SignOutButton:222",
       "kind": "declares"
     },
     {
-      "from": "src/react/primitives.tsx#AuthGate:276",
+      "from": "src/react/primitives.tsx#AuthGate:307",
       "to": "src/react/context.tsx#useAuth:49",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#AuthStatus:214",
+      "from": "src/react/primitives.tsx#AuthStatus:245",
       "to": "src/react/context.tsx#useAuth:49",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#AuthStatus:214",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "from": "src/react/primitives.tsx#AuthStatus:245",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "calls"
     },
     {
       "from": "src/react/primitives.tsx#PasswordField:82",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#SignOutButton:191",
+      "from": "src/react/primitives.tsx#SignOutButton:222",
       "to": "src/react/context.tsx#useAuth:49",
       "kind": "calls"
     },
     {
-      "from": "src/react/primitives.tsx#SignOutButton:191",
-      "to": "src/react/locale.tsx#useAuthLocale:48",
+      "from": "src/react/primitives.tsx#SignOutButton:222",
+      "to": "src/react/locale.tsx#useAuthLocale:51",
       "kind": "calls"
     },
     {
